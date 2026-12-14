@@ -1,25 +1,37 @@
-# HermesBot desktop releases
+# HermesBot
 
-[Download the latest release](https://github.com/rubengarciajr/hermesbot/releases/latest)
+**Desktop beta for Apple Silicon and x86-64 Linux**
 
-This private repository distributes desktop builds. Keep your own Hermes configuration, model choices and gateway sign-ins on your device.
+Chat with your Hermes agents, switch gateways, and review project changes in one place. Start with the local demo or connect a [Hermes Agent](https://github.com/NousResearch/hermes-agent) gateway you already use. Downloads and updates require no GitHub account.
 
-## First installation
+## Download
 
-Choose the file for your computer from the release assets. The automatically generated source archives contain this guide only.
+| Computer | HermesBot v0.14.0 | First installation |
+| --- | --- | --- |
+| Mac · Apple Silicon | **[Download for Mac ↓](https://github.com/rubengarciajr/hermesbot/releases/download/v0.14.0/HermesBot-0.14.0-Mac-Apple-Silicon.zip)** | Extract the ZIP and move HermesBot.app to Applications. |
+| Omarchy · Intel or AMD | **[Download for Omarchy ↓](https://github.com/rubengarciajr/hermesbot/releases/download/v0.14.0/hermesbot-0.14.0-1-x86_64.pkg.tar.zst)** | Open a terminal in Downloads and run the command below. |
+| Linux · Intel or AMD | **[Download portable archive ↓](https://github.com/rubengarciajr/hermesbot/releases/download/v0.14.0/HermesBot-0.14.0-omarchy-x86_64.tar.gz)** | Extract the archive, review the included README and run `./install.sh` inside the folder. |
 
-- **Apple Silicon Mac** — Extract the Mac ZIP. Move HermesBot.app to /Applications and open it. This is an ad hoc signed test build. It has no Apple notarization.
-- **Omarchy on Intel or AMD** — Install the .pkg.tar.zst file with `sudo pacman -U ./hermesbot-VERSION-1-x86_64.pkg.tar.zst`, substituting the version in the filename. The package uses HermesBot release verification and has no separate Arch packager signature.
-- **Linux user installation** — Alternatively, unpack the .tar.gz on x86-64 Linux, review the README and run `./install.sh` for a per-user installation. The desktop dependencies listed there must already be present.
+For a system-wide Omarchy installation, run
 
-## Updates
+```sh
+sudo pacman -U ./hermesbot-0.14.0-1-x86_64.pkg.tar.zst
+```
 
-Install [GitHub CLI](https://cli.github.com/) and run `gh auth login --hostname github.com` once with an account that has read access to this repository. You can check your access with `gh auth status`. Never send your password or access token to the developer.
+Choose one Linux installation method. The portable version installs under your home directory and requires the desktop dependencies listed in its README.
 
-Open **App settings → Updates**. HermesBot checks on launch and every four hours when automatic updates are enabled. You can check manually at any time. Only published stable releases with a newer version and a valid signed manifest are eligible. HermesBot verifies the signature and the selected file's SHA-256 before installation.
+The Mac beta is ad hoc signed and has no Apple notarization. macOS may block first launch. The Omarchy package has no separate pacman signature. You can compare your download’s SHA-256 with the [release manifest](https://github.com/rubengarciajr/hermesbot/releases/download/v0.14.0/HermesBot-update.json).
 
-For a system-wide Linux package, select **Authorize update** and approve the system prompt. The installer uses polkit and pacman. A running chat stays open. Quit and reopen HermesBot after installation to use the new build.
+## Get started
 
-## Reporting a problem
+1. Open HermesBot. Try the demo or open **App settings → Connection** to connect your gateway.
+2. Select a bot and send a message. Your gateway manages its own models and sign-in.
+3. Open **Menu → Updates** to check for a new version. Automatic checks run at launch and every four hours. HermesBot verifies each update before installation. Choose **Restart HermesBot** when ready.
 
-Include the app version, platform and redacted error. Keep tokens, private URLs, project files and chat history out of reports.
+### Upgrading from an older build
+
+If version 0.13.0 or earlier asks for a GitHub login, install the current download once. Future versions update directly in the app. System-wide Linux installations still require local approval.
+
+[Latest release notes](https://github.com/rubengarciajr/hermesbot/releases/latest) · [All releases](https://github.com/rubengarciajr/hermesbot/releases)
+
+This repository distributes compiled desktop builds and an optional gateway connector. GitHub’s source archives contain this guide. When reporting a problem, include the app version, operating system and a redacted error. Keep passwords, access tokens, private gateway addresses and conversations out of public reports.
