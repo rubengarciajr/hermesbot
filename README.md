@@ -6,21 +6,21 @@ Chat with your Hermes agents, switch gateways, and review project changes in one
 
 ## Download
 
-| Computer | HermesBot v0.15.0 | First installation |
+| Computer | HermesBot v0.16.0 | First installation |
 | --- | --- | --- |
-| Mac · Apple Silicon | **[Download for Mac ↓](https://github.com/rubengarciajr/hermesbot/releases/download/v0.15.0/HermesBot-0.15.0-Mac-Apple-Silicon.zip)** | Extract the ZIP and move HermesBot.app to Applications. |
-| Omarchy · Intel or AMD | **[Download for Omarchy ↓](https://github.com/rubengarciajr/hermesbot/releases/download/v0.15.0/hermesbot-0.15.0-1-x86_64.pkg.tar.zst)** | Open a terminal in Downloads and run the command below. |
-| Linux · Intel or AMD | **[Download portable archive ↓](https://github.com/rubengarciajr/hermesbot/releases/download/v0.15.0/HermesBot-0.15.0-omarchy-x86_64.tar.gz)** | Extract the archive, review the included README and run `./install.sh` inside the folder. |
+| Mac · Apple Silicon | **[Download for Mac ↓](https://github.com/rubengarciajr/hermesbot/releases/download/v0.16.0/HermesBot-0.16.0-Mac-Apple-Silicon.zip)** | Extract the ZIP and move HermesBot.app to Applications. |
+| Omarchy · Intel or AMD | **[Download for Omarchy ↓](https://github.com/rubengarciajr/hermesbot/releases/download/v0.16.0/hermesbot-0.16.0-1-x86_64.pkg.tar.zst)** | Open a terminal in Downloads and run the command below. |
+| Linux · Intel or AMD | **[Download portable archive ↓](https://github.com/rubengarciajr/hermesbot/releases/download/v0.16.0/HermesBot-0.16.0-omarchy-x86_64.tar.gz)** | Extract the archive, review the included README and run `./install.sh` inside the folder. |
 
 For a system-wide Omarchy installation, run
 
 ```sh
-sudo pacman -U ./hermesbot-0.15.0-1-x86_64.pkg.tar.zst
+sudo pacman -U ./hermesbot-0.16.0-1-x86_64.pkg.tar.zst
 ```
 
 Choose one Linux installation method. The portable version installs under your home directory and requires the desktop dependencies listed in its README.
 
-The Mac beta is ad hoc signed and has no Apple notarization. macOS may block first launch. The Omarchy package has no separate pacman signature. You can compare your download’s SHA-256 with the [release manifest](https://github.com/rubengarciajr/hermesbot/releases/download/v0.15.0/HermesBot-update.json).
+The Mac beta is ad hoc signed and has no Apple notarization. macOS may block first launch. The Omarchy package has no separate pacman signature. You can compare your download’s SHA-256 with the [release manifest](https://github.com/rubengarciajr/hermesbot/releases/download/v0.16.0/HermesBot-update.json).
 
 ## Get started
 
